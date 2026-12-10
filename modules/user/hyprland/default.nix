@@ -18,6 +18,7 @@ let
     fullscreen = lua "hl.dsp.window.fullscreen()";
     layoutmsg = msg: lua ''hl.dsp.layout("${msg}")'';
     killactive = lua "hl.dsp.window.kill(activewindow)";
+    closeactive = lua "hl.dsp.window.close(activewindow)";
     moveToWorkspaceSilent =
       ws: lua ''hl.dsp.window.move({ workspace = "${toString ws}", follow = false })'';
     focusWorkSpaceOnCurrentMonitor =
@@ -147,7 +148,7 @@ in
         (bind "Print" (dsp.exec "grimblast copy area"))
         (bind "SHIFT + Print" (dsp.exec "kooha"))
         (bind "${mainMod} + TAB" (dsp.exec "rofi -show drun -theme grid"))
-        (bind "${mainMod} + SHIFT + C" (dsp.killactive))
+        (bind "${mainMod} + SHIFT + C" (dsp.closeactive))
         (bind "${mainMod} + J" (dsp.layoutmsg "cycleprev"))
         (bind "${mainMod} + K" (dsp.layoutmsg "cyclenext"))
         (bind "${mainMod} + SHIFT + J" (dsp.layoutmsg "swapprev"))
