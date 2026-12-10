@@ -46,6 +46,7 @@
     ../../modules/user/difftastic
     ../../modules/user/graphic-design-tools
     ../../modules/user/blender
+    ../../modules/user/yubikey/git-multi-sign.nix
 
     ./fonts
   ];
@@ -61,9 +62,12 @@
   programs.git = {
     enable = true;
 
-    signing.format = "openpgp";
+    signing.signByDefault = true;
 
     settings = {
+      # Our state version is too old, so we set the setting directly rather than using `programs.git.signing`
+      gpg.format = "ssh";
+
       pull.rebase = true;
       
       core.editor = "vim";
