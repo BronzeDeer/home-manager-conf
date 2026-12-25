@@ -53,6 +53,11 @@ in
       color13 = "${themeConfig.bright-magenta}";
       color14 = "${themeConfig.bright-cyan}";
       color15 = "${themeConfig.bright-white}";
+
+      cursor_trail = "5";
+      cursor_trail_decay = "0.05 0.2";
+      cursor_trail_start_threshold = "2";
+      custom_shaders = "cursor-trail-motion-blur";
     };
     extraConfig = ''
       # - Use additional nerd symbols
