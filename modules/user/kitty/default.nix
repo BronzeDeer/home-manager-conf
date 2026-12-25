@@ -58,6 +58,8 @@ in
       cursor_trail_decay = "0.05 0.2";
       cursor_trail_start_threshold = "2";
       custom_shaders = "cursor-trail-motion-blur";
+
+      remember_window_size = "no";
     };
     extraConfig = ''
       # - Use additional nerd symbols
