@@ -13,6 +13,13 @@ let
   };
 in
 {
+  home.file.mechabar-scripts = {
+    source = mechabar + "/scripts";
+    target = ".config/waybar/scripts";
+    recursive = true;
+
+  };
+
   programs.waybar = {
     enable = true;
     systemd.enable = true;
