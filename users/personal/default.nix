@@ -47,6 +47,7 @@
     ../../modules/user/graphic-design-tools
     ../../modules/user/blender
     ../../modules/user/yubikey/git-multi-sign.nix
+    ../../modules/user/nh
 
     ./fonts
   ];
